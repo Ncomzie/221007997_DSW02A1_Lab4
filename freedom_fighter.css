@@ -1,0 +1,9 @@
+#pics img,
+#favorites img {
+    width: 150px;
+    height: 100px;
+}
+
+.selected {
+    border: 3px solid green;
+}

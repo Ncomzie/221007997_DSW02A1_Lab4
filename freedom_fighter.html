@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mandela Gallery</title>
+
+    <style>
+    #pics img, #favorites img {
+        width: 150px;
+        height: 100px;
+        object-fit: cover;
+    }
+
+    .selected {
+        border: 3px solid green;
+    }
+</style>
+
+</head>
+<body>
+
+    <h2>Images</h2>
+    <div id="pics">
+        <img src="mandela/mandel1.jpg" alt="Mandela 1">
+        <img src="mandela/mandela2.jpg" alt="Mandela 2">
+        <img src="mandela/mandela3.jpg" alt="Mandela 3">
+        <img src="mandela/mandela4.webp" alt="Mandela 4">
+        <img src="mandela/mandela5.jpg" alt="Mandela 5">
+        <img src="mandela/mandela6.jpg" alt="Mandela 6">
+    </div>
+
+    <h2>Favorites</h2>
+    <div id="favorites"></div>
+
+    <h2>Actions</h2>
+    <ul id="actions"></ul>
+
+    <p id="message"></p>
+    <p id="counter"></p>
+
+    <script src="freedom_fighter.js"></script>
+
+</body>
+</html>
